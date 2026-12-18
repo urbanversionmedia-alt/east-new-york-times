@@ -6,12 +6,21 @@
     <atom:link href="https://eastnewyorktimes.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Independent community news for East New York, Cypress Hills, City Line, Starrett City and Brownsville, Brooklyn.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 21 Nov 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 -0500</lastBuildDate>
     <image>
       <url>https://eastnewyorktimes.com/enyt-mark-512.png</url>
       <title>East New York Times</title>
       <link>https://eastnewyorktimes.com/</link>
     </image>
+    <item>
+      <title>After Milwaukee Mosque Attack, East New York’s Mosques Ask Police to Come Before, Not After</title>
+      <link>https://eastnewyorktimes.com/east-new-york-mosque-patrols-after-milwaukee-attack/</link>
+      <guid isPermaLink="true">https://eastnewyorktimes.com/east-new-york-mosque-patrols-after-milwaukee-attack/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 -0500</pubDate>
+      <dc:creator>Deric Johnson</dc:creator>
+      <category>Public Safety</category>
+      <description>A police car came within an hour when Masjid Al-Aman called the 75th Precinct. The next day, a mosque leader said he had not seen one.</description>
+    </item>
     <item>
       <title>Thanksgiving Food Distribution Includes East New York Organizations</title>
       <link>https://eastnewyorktimes.com/thanksgiving-food-distribution-east-new-york-organizations/</link>
@@ -262,14 +271,6 @@
       <pubDate>Sat, 27 Jun 2026 09:00:00 -0400</pubDate>
       <dc:creator>Deric Johnson</dc:creator>
       <description>At Community Board 5’s final meeting of the session, Assemblymember Nikki Lucas explained how state budget and legislative work are landing in East New York, Starrett City and Brownsville.</description>
-    </item>
-    <item>
-      <title>Governor and Brooklyn DA Charge 23 Alleged Gang Members in 176-Count Case — What It Means for East New York</title>
-      <link>https://eastnewyorktimes.com/publicsafety/</link>
-      <guid isPermaLink="true">https://eastnewyorktimes.com/publicsafety/</guid>
-      <pubDate>Fri, 26 Jun 2026 09:00:00 -0400</pubDate>
-      <dc:creator>Deric Johnson</dc:creator>
-      <description>The Governor and Brooklyn District Attorney Eric Gonzalez announced a 176-count case against 23 alleged gang members in Brooklyn, including conspiracy to commit murder and weapons charges. Here is why East New York — and the 75th Precinct — should be paying attention.</description>
     </item>
   </channel>
 </rss>
