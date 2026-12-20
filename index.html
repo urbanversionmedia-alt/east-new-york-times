@@ -197,6 +197,8 @@
       justify-content: center;
       overflow: hidden;
     }
+    .featured-story-img-placeholder--uncropped,
+    .featured-story-img-placeholder--uncropped .featured-story-img { aspect-ratio: 2048 / 1330; }
     .featured-label { display: flex; align-items: center; gap: 0.5rem; }
     .featured-badge {
       font-size: 0.65rem;
@@ -751,12 +753,11 @@
         <div class="hero-grid">
           <!-- Featured story -->
           <div class="featured-story">
-            <a href="/east-new-york-mosque-patrols-after-milwaukee-attack/" class="featured-story-img-placeholder"><img fetchpriority="high" decoding="async" src="/east-new-york-mosque-patrols-after-milwaukee-attack/inside-mosque.jpg" alt="Rows of worshippers stand together on a blue carpet during prayers." width="2048" height="1128" class="featured-story-img"></a>
-            <p style="font-size:0.72rem;line-height:1.5;color:var(--text-muted);">Worshippers pray at Masjid Al-Aman on Forbell Street in East New York. (Photo courtesy of Khairul Islam)</p>
-            <div class="featured-label"><span class="featured-badge">Featured Story</span><span class="tag tag--red">Public Safety</span></div>
-            <h1><a href="/east-new-york-mosque-patrols-after-milwaukee-attack/">After Milwaukee Mosque Attack, East New York’s Mosques Ask Police to Come Before, Not After</a></h1>
-            <p class="excerpt">A police car came within an hour when Masjid Al-Aman called the 75th Precinct. The next day, a mosque leader said he had not seen one. <a href="/east-new-york-mosque-patrols-after-milwaukee-attack/" style="color:var(--accent);font-weight:600;">Read the story →</a></p>
-            <div class="story-meta"><span><strong>Deric Johnson</strong></span><time datetime="2026-12-18">December 18, 2026</time></div>
+            <a href="/east-new-york-dog-waste-sidewalk-rules/" class="featured-story-img-placeholder featured-story-img-placeholder--uncropped"><img fetchpriority="high" decoding="async" src="/east-new-york-dog-waste-sidewalk-rules/Dogdodo.jpg" alt="A green curbside sign asks dog walkers to clean up after their dogs." width="2048" height="1330" class="featured-story-img"></a>
+            <div class="featured-label"><span class="featured-badge">Featured Story</span><span class="tag tag--blue">Civic</span></div>
+            <h1><a href="/east-new-york-dog-waste-sidewalk-rules/">Your Sidewalk, Your Fine: What the City’s Dog Waste Rules Mean for East New York Homeowners</a></h1>
+            <p class="excerpt">Under city law, property owners can be held responsible for dog waste on their sidewalk, even when it isn’t from their dog. DSNY is reminding New Yorkers with a new sign contest. <a href="/east-new-york-dog-waste-sidewalk-rules/" style="color:var(--accent);font-weight:600;">Read the story →</a></p>
+            <div class="story-meta"><span><strong>Deric Johnson</strong></span><time datetime="2026-12-19">December 19, 2026</time></div>
           </div>
 
           <!-- Side stories -->
@@ -802,6 +803,13 @@
           <a href="#" onclick="showPage('articles'); return false;">All Stories →</a>
         </div>
         <div class="news-grid">
+          <div class="news-card">
+            <a href="/east-new-york-mosque-patrols-after-milwaukee-attack/" class="news-card-img"><img loading="lazy" decoding="async" src="/east-new-york-mosque-patrols-after-milwaukee-attack/inside-mosque.jpg" alt="Rows of worshippers stand together on a blue carpet during prayers." width="2048" height="1128"></a>
+            <span class="tag tag--red">Public Safety</span>
+            <h3><a href="/east-new-york-mosque-patrols-after-milwaukee-attack/">After Milwaukee Mosque Attack, East New York’s Mosques Ask Police to Come Before, Not After</a></h3>
+            <p>A police car came within an hour when Masjid Al-Aman called the 75th Precinct. The next day, a mosque leader said he had not seen one.</p>
+            <div class="story-meta"><span><strong>Deric Johnson</strong></span><time datetime="2026-12-18">December 18, 2026</time></div>
+          </div>
           <div class="news-card">
             <a href="/thanksgiving-food-distribution-east-new-york-organizations/" class="news-card-img"><img loading="lazy" decoding="async" src="/thanksgiving-food-distribution.jpg" alt="A worker moves a box of food beside stacks of produce outside Brooklyn Borough Hall." width="640" height="360"></a>
             <span class="tag tag--green">Community</span>
@@ -1295,6 +1303,13 @@
         <p>Every article published by East New York Times — civic coverage, community voices, and neighborhood news.</p>
       </div>
       <div class="articles-grid">
+        <div class="article-card">
+          <a href="/east-new-york-dog-waste-sidewalk-rules/" class="article-card-img"><img loading="lazy" decoding="async" src="/east-new-york-dog-waste-sidewalk-rules/Dogdodo.jpg" alt="A green curbside sign asks dog walkers to clean up after their dogs." width="2048" height="1330"></a>
+          <span class="tag tag--blue">Civic</span>
+          <h2><a href="/east-new-york-dog-waste-sidewalk-rules/">Your Sidewalk, Your Fine: What the City’s Dog Waste Rules Mean for East New York Homeowners</a></h2>
+          <p>Under city law, property owners can be held responsible for dog waste on their sidewalk, even when it isn’t from their dog. DSNY is reminding New Yorkers with a new sign contest.</p>
+          <div class="story-meta"><span><strong>Deric Johnson</strong></span><time datetime="2026-12-19">December 19, 2026</time></div>
+        </div>
         <div class="article-card">
           <a href="/east-new-york-mosque-patrols-after-milwaukee-attack/" class="article-card-img" style="overflow:hidden;"><img loading="lazy" decoding="async" src="/east-new-york-mosque-patrols-after-milwaukee-attack/inside-mosque.jpg" alt="Rows of worshippers stand together on a blue carpet during prayers." width="2048" height="1128" style="width:100%;height:100%;object-fit:cover;"></a>
           <span class="tag tag--red">Public Safety</span>
