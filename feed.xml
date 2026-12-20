@@ -6,12 +6,21 @@
     <atom:link href="https://eastnewyorktimes.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Independent community news for East New York, Cypress Hills, City Line, Starrett City and Brownsville, Brooklyn.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 -0500</lastBuildDate>
     <image>
       <url>https://eastnewyorktimes.com/enyt-mark-512.png</url>
       <title>East New York Times</title>
       <link>https://eastnewyorktimes.com/</link>
     </image>
+    <item>
+      <title>Your Sidewalk, Your Fine: What the City’s Dog Waste Rules Mean for East New York Homeowners</title>
+      <link>https://eastnewyorktimes.com/east-new-york-dog-waste-sidewalk-rules/</link>
+      <guid isPermaLink="true">https://eastnewyorktimes.com/east-new-york-dog-waste-sidewalk-rules/</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 -0500</pubDate>
+      <dc:creator>Deric Johnson</dc:creator>
+      <category>Civic</category>
+      <description>Under city law, property owners can be held responsible for dog waste on their sidewalk, even when it isn’t from their dog. DSNY is reminding New Yorkers with a new sign contest.</description>
+    </item>
     <item>
       <title>After Milwaukee Mosque Attack, East New York’s Mosques Ask Police to Come Before, Not After</title>
       <link>https://eastnewyorktimes.com/east-new-york-mosque-patrols-after-milwaukee-attack/</link>
@@ -263,14 +272,6 @@
       <pubDate>Mon, 29 Jun 2026 09:00:00 -0400</pubDate>
       <dc:creator>Deric Johnson</dc:creator>
       <description>At Community Board 5’s last general board meeting of the session, Chair Alice Lowman warned that non-attendance could reshape the board in September.</description>
-    </item>
-    <item>
-      <title>Nikki Lucas Connects Albany Budget Fights to East New York’s Housing, Schools and Jobs</title>
-      <link>https://eastnewyorktimes.com/nikki-lucas-cb5-budget-housing-education-democratic-leadership/</link>
-      <guid isPermaLink="true">https://eastnewyorktimes.com/nikki-lucas-cb5-budget-housing-education-democratic-leadership/</guid>
-      <pubDate>Sat, 27 Jun 2026 09:00:00 -0400</pubDate>
-      <dc:creator>Deric Johnson</dc:creator>
-      <description>At Community Board 5’s final meeting of the session, Assemblymember Nikki Lucas explained how state budget and legislative work are landing in East New York, Starrett City and Brownsville.</description>
     </item>
   </channel>
 </rss>
