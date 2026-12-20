@@ -1,15 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://eastnewyorktimes.com/east-new-york-mosque-patrols-after-milwaukee-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>East New York Times</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T00:00:00-04:00</news:publication_date>
-      <news:title>After Milwaukee Mosque Attack, East New York’s Mosques Ask Police to Come Before, Not After</news:title>
-    </news:news>
-  </url>
 </urlset>
