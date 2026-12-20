@@ -180,6 +180,8 @@
 
     /* Featured story */
     .featured-story { display: flex; flex-direction: column; gap: 1rem; }
+    .featured-story figure { margin: 0; }
+    .featured-story figcaption { margin-top: .55rem; font-size: .75rem; color: var(--text-muted); }
     .featured-story-img {
       width: 100%;
       aspect-ratio: 16/9;
@@ -753,7 +755,10 @@
         <div class="hero-grid">
           <!-- Featured story -->
           <div class="featured-story">
-            <a href="/east-new-york-dog-waste-sidewalk-rules/" class="featured-story-img-placeholder featured-story-img-placeholder--uncropped"><img fetchpriority="high" decoding="async" src="/east-new-york-dog-waste-sidewalk-rules/Dogdodo.jpg" alt="A green curbside sign asks dog walkers to clean up after their dogs." width="2048" height="1330" class="featured-story-img"></a>
+            <figure>
+              <a href="/east-new-york-dog-waste-sidewalk-rules/" class="featured-story-img-placeholder featured-story-img-placeholder--uncropped"><img fetchpriority="high" decoding="async" src="/east-new-york-dog-waste-sidewalk-rules/Dogdodo.jpg" alt="A green curbside sign asks dog walkers to clean up after their dogs." width="2048" height="1330" class="featured-story-img"></a>
+              <figcaption>Photo Credit: Deric Johnson</figcaption>
+            </figure>
             <div class="featured-label"><span class="featured-badge">Featured Story</span><span class="tag tag--blue">Civic</span></div>
             <h1><a href="/east-new-york-dog-waste-sidewalk-rules/">Your Sidewalk, Your Fine: What the City’s Dog Waste Rules Mean for East New York Homeowners</a></h1>
             <p class="excerpt">Under city law, property owners can be held responsible for dog waste on their sidewalk, even when it isn’t from their dog. DSNY is reminding New Yorkers with a new sign contest. <a href="/east-new-york-dog-waste-sidewalk-rules/" style="color:var(--accent);font-weight:600;">Read the story →</a></p>
