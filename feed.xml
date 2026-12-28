@@ -6,12 +6,21 @@
     <atom:link href="https://eastnewyorktimes.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Independent community news for East New York, Cypress Hills, City Line, Starrett City and Brownsville, Brooklyn.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:37:00 -0500</lastBuildDate>
     <image>
       <url>https://eastnewyorktimes.com/enyt-mark-512.png</url>
       <title>East New York Times</title>
       <link>https://eastnewyorktimes.com/</link>
     </image>
+    <item>
+      <title>Brooklyn gets the first new jail. It should not inherit Rikers.</title>
+      <link>https://eastnewyorktimes.com/op-ed-brooklyn-first-new-jail-should-not-inherit-rikers/</link>
+      <guid isPermaLink="true">https://eastnewyorktimes.com/op-ed-brooklyn-first-new-jail-should-not-inherit-rikers/</guid>
+      <pubDate>Mon, 28 Dec 2026 08:37:00 -0500</pubDate>
+      <dc:creator>C. Delaine Dixon, MPA I/O</dc:creator>
+      <category>Opinion</category>
+      <description>Op-ed: C. Delaine Dixon on what the first federal remediation report on Rikers means for the new jail at 275 Atlantic Avenue in Brooklyn.</description>
+    </item>
     <item>
       <title>Your Sidewalk, Your Fine: What the City’s Dog Waste Rules Mean for East New York Homeowners</title>
       <link>https://eastnewyorktimes.com/east-new-york-dog-waste-sidewalk-rules/</link>
@@ -264,14 +273,6 @@
       <pubDate>Thu, 02 Jul 2026 09:00:00 -0400</pubDate>
       <dc:creator>Deric Johnson</dc:creator>
       <description>Captain Lori Perez, the NYPD officer now overseeing Youth Strategies at 127 Pennsylvania Avenue, told CB5 she wants to restore the building and bring youth programming back to East New York.</description>
-    </item>
-    <item>
-      <title>“No Attendance, You Won’t Be on the Board”: CB5 Chair Alice Lowman Draws a Line on Non-Attendance and Borough</title>
-      <link>https://eastnewyorktimes.com/alice-lowman-cb5-attendance-borough-hall-reversal/</link>
-      <guid isPermaLink="true">https://eastnewyorktimes.com/alice-lowman-cb5-attendance-borough-hall-reversal/</guid>
-      <pubDate>Mon, 29 Jun 2026 09:00:00 -0400</pubDate>
-      <dc:creator>Deric Johnson</dc:creator>
-      <description>At Community Board 5’s last general board meeting of the session, Chair Alice Lowman warned that non-attendance could reshape the board in September.</description>
     </item>
   </channel>
 </rss>
