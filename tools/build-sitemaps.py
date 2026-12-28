@@ -29,7 +29,8 @@ import re
 import sys
 import html as htmllib
 from xml.sax.saxutils import escape
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 SITE = "https://eastnewyorktimes.com"
 PUBLICATION_NAME = "East New York Times"
@@ -60,7 +61,7 @@ STATIC_LASTMOD = {
     "deric-johnson": "2026-11-19",
 }
 
-TZ = timezone(timedelta(hours=-4))  # America/New_York, EDT
+TZ = ZoneInfo("America/New_York")  # switches between EST and EDT automatically
 
 
 def repo_root() -> str:
