@@ -31,8 +31,9 @@
     .article-wrap{width:min(100% - 2.5rem,var(--max-w));margin:auto;padding:3rem 0 4rem}.tag{display:inline-block;font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(245,166,35,.14);color:var(--accent);padding:.28rem .65rem;border-radius:4px}.article-headline{font:800 clamp(2rem,5vw,3.35rem)/1.08 var(--display);letter-spacing:-.025em;margin:1rem 0}.article-deck{font-size:1.08rem;color:var(--muted);margin:0 0 1.25rem}.article-byline{display:flex;gap:.5rem 1rem;flex-wrap:wrap;color:var(--muted);font-size:.8rem;margin:0 0 1.75rem}.article-byline a{text-underline-offset:2px}
     figure{margin:0 0 2rem}figcaption{font-size:.75rem;color:var(--muted);margin-top:.55rem}.article-body{font:1.08rem/1.82 Georgia,'Times New Roman',serif;color:#d8dde5}.article-body p,.article-body ul{margin:0 0 1.4rem}.article-body h2{font:700 1.55rem/1.2 var(--display);color:var(--text);margin:2.6rem 0 1rem}.article-body figure{margin:2.25rem 0}.article-body figcaption{font: .75rem/1.6 var(--body)}.article-body a{color:var(--accent);overflow-wrap:anywhere}
     .btn-accent{display:inline-block;background:var(--accent);color:var(--bg);padding:.65rem 1.2rem;border-radius:6px;font-size:.78rem;font-weight:700;text-decoration:none}.article-nav{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border)}.footer{border-top:1px solid var(--border);padding:2rem 1.5rem;text-align:center;color:var(--muted);font-size:.72rem}.footer p{margin:0}
+    .article-byline{align-items:center;flex-wrap:nowrap}.author-headshot{width:56px;height:56px;flex:none;object-fit:cover;border-radius:50%}.byline-text{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem 1rem;min-width:0}
     .author-bio{margin-top:2.5rem;padding:1.25rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);color:var(--muted);font-size:.9rem}.author-bio strong{color:var(--text)}.author-bio p{margin:.35rem 0 0}.sources{margin-top:2rem;color:var(--muted);font-size:.82rem}.sources h2{font:700 1.1rem/1.2 var(--display);color:var(--text);margin:0 0 .75rem}.sources ul{margin:0;padding-left:1.1rem}.sources li{margin-bottom:.45rem}
-    @media(max-width:520px){.header-substack{display:none}.article-wrap{padding-top:2rem}}
+    @media(max-width:520px){.byline-text strong{flex-basis:100%}.header-substack{display:none}.article-wrap{padding-top:2rem}}
   </style>
   <script type="application/ld+json">
   {
@@ -65,7 +66,7 @@
         <span class="tag">Opinion</span>
         <h1 class="article-headline">Brooklyn gets the first new jail. It should not inherit Rikers.</h1>
         <p class="article-deck">Notification is not accountability.</p>
-        <div class="article-byline"><strong>By C. Delaine Dixon, MPA I/O</strong><span>Published <time datetime="2026-12-28">December 28, 2026</time></span><span>4 min read</span></div>
+        <div class="article-byline"><img class="author-headshot" src="/c-delaine-dixon-byline.jpg" width="224" height="224" decoding="async" alt="C. Delaine Dixon"><div class="byline-text"><strong>By C. Delaine Dixon, MPA I/O</strong><span>Published <time datetime="2026-12-28">December 28, 2026</time></span><span>4 min read</span></div></div>
       </header>
       <figure>
         <img src="/brooklyn-jail-atlantic-avenue.jpg" width="2048" height="1554" fetchpriority="high" decoding="async" alt="The new Brooklyn jail under construction, seen from the corner of Smith Street and Atlantic Avenue">
