@@ -104,15 +104,27 @@
   "dateModified": "2026-06-29T09:00:00-04:00"
 }
   </script>
+  <link rel="stylesheet" href="/site-menu.css" />
+  <script src="/site-menu.js" defer></script>
 </head>
 <body>
-  <header class="header">
-    <div class="header-inner">
-      <a href="/">
-        <div class="masthead-name">East New York <span>Times</span></div>
-        <span class="masthead-sub">Independent Community Journalism</span>
+  <header class="site-menu">
+    <div class="site-menu-bar">
+      <a href="/" class="site-menu-logo" aria-label="East New York Times home">
+        <span class="site-menu-name">East New York <span>Times</span></span>
+        <span class="site-menu-tag">East New York &middot; Brooklyn &middot; Est. 2026</span>
       </a>
-      <a href="https://eastnewyorktimes1.substack.com" target="_blank" rel="noopener" class="header-substack">Subscribe Free</a>
+      <nav class="site-menu-links" id="site-menu-links" aria-label="Primary">
+        <ul>
+          <li><a href="/stories/">Stories</a></li>
+          <li><a href="/#opinion">Opinion</a></li>
+          <li><a href="/#events">Events</a></li>
+          <li><a href="/honorary-street-names/">Street Names</a></li>
+          <li><a href="/about/">About</a></li>
+        </ul>
+      </nav>
+      <a href="https://eastnewyorktimes1.substack.com" class="site-menu-subscribe" target="_blank" rel="noopener">Subscribe</a>
+      <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-menu-links" aria-label="Open menu"><span></span></button>
     </div>
   </header>
   <div class="back-bar"><a href="/"><span>←</span> Back to East New York Times</a></div>
