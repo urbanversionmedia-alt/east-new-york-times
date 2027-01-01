@@ -263,13 +263,14 @@
     .breaking-ticker { overflow: hidden; flex: 1; }
     .breaking-track {
       display: flex;
-      gap: 3rem;
+      width: max-content;
       white-space: nowrap;
-      animation: ticker 60s linear infinite;
+      animation: ticker 90s linear infinite;
       font-size: 0.8rem;
       color: var(--text-muted);
     }
-    .breaking-track:hover { animation-play-state: paused; }
+    .tick-item::after { content: '·'; margin: 0 1.5rem; }
+    .breaking-track:hover, .breaking-track:focus-within { animation-play-state: paused; }
     .breaking-track a { color: var(--text); font-weight: 500; }
     .breaking-track a:hover { color: var(--accent); }
     @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
@@ -712,34 +713,25 @@
           <span class="breaking-label">Latest</span>
           <div class="breaking-ticker">
             <div class="breaking-track">
-              <span><a href="/juneteenth/" target="_blank">THANK YOU: Juneteenth NYC celebrates a successful festival &amp; parade — Merchants Association virtual meeting ahead</a></span>
-              <span>·</span>
-              <span>Thursdays through Nov 19: Opportunity Hub farm stand — 1390 Pennsylvania Ave, 2–5pm · cash, credit, EBT &amp; FMNP</span>
-              <span>·</span>
-              <span>Oct 1: Construction Business &amp; Job Resource Fair — 817 Livonia Ave, 4–7pm</span>
-              <span>·</span>
-              <span>Oct 3: 12th Annual East Brooklyn 5K — Spring Creek Park at Gateway Mall, check-in 8am</span>
-              <span>·</span>
-              <span>Oct 3: Love Your Library Day — New Lots Library, 818 Schenck Ave, 10am–4:30pm</span>
-              <span>·</span>
-              <span>Oct 10: Birding in Highland Park — Upper Highland Park parking lot, 10am</span>
-              <span>·</span>
-              <span>Oct 28: Community Board 5 General Board Meeting — 127 Pennsylvania Ave, 6:30pm</span>
-              <span>·</span>
-              <span><a href="/juneteenth/" target="_blank">THANK YOU: Juneteenth NYC celebrates a successful festival &amp; parade — Merchants Association virtual meeting ahead</a></span>
-              <span>·</span>
-              <span>Thursdays through Nov 19: Opportunity Hub farm stand — 1390 Pennsylvania Ave, 2–5pm · cash, credit, EBT &amp; FMNP</span>
-              <span>·</span>
-              <span>Oct 1: Construction Business &amp; Job Resource Fair — 817 Livonia Ave, 4–7pm</span>
-              <span>·</span>
-              <span>Oct 3: 12th Annual East Brooklyn 5K — Spring Creek Park at Gateway Mall, check-in 8am</span>
-              <span>·</span>
-              <span>Oct 3: Love Your Library Day — New Lots Library, 818 Schenck Ave, 10am–4:30pm</span>
-              <span>·</span>
-              <span>Oct 10: Birding in Highland Park — Upper Highland Park parking lot, 10am</span>
-              <span>·</span>
-              <span>Oct 28: Community Board 5 General Board Meeting — 127 Pennsylvania Ave, 6:30pm</span>
-              <span>·</span>
+              <!-- Last day to show an item goes in data-until (New York date). The list appears twice so the scroll loops. -->
+              <span class="tick-item"><a href="/east-new-york-affordable-housing-fast-track/">New: East New York led the city in new affordable housing. Who can afford it?</a></span>
+              <span class="tick-item"><a href="/medicaid-work-rules-start-jan-1-check-where-you-stand/">Medicaid work rules are now in effect. Here’s what to know</a></span>
+              <span class="tick-item" data-until="2027-01-31"><a href="https://portal.311.nyc.gov/article/?kanumber=KA-03650" target="_blank" rel="noopener">From Jan 4: Emergency heating help for eligible households. Call 718-557-1399</a></span>
+              <span class="tick-item" data-until="2027-01-05"><a href="https://www.nyc.gov/assets/brooklyncb15/downloads/pdf/2026/United-States-Post-Office-Hiring-Events.pdf" target="_blank" rel="noopener">Jan 5: Postal Service hiring event, 1050 Forbell St, 10am–2pm</a></span>
+              <span class="tick-item" data-until="2027-01-16"><a href="https://www.nycgovparks.org/events/2027/01/16/mlk-jr-day-of-service-at-highland-park" target="_blank" rel="noopener">Jan 16: MLK Day of Service at Highland Park, Jamaica Ave &amp; Shepherd Ave, 10am–noon, free</a></span>
+              <span class="tick-item" data-until="2027-01-20"><a href="https://www.bklynlibrary.org/calendar/vision-board-party-new-lots-library-20270120-0200pm" target="_blank" rel="noopener">Jan 20: Free Vision Board Party for adults, New Lots Library, 818 Schenck Ave, 2–4pm</a></span>
+              <span class="tick-item" data-until="2027-01-27"><a href="https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page" target="_blank" rel="noopener">Jan 27: Community Board 5 General Board Meeting, 127 Pennsylvania Ave, 3rd floor, 6:30pm</a></span>
+              <span class="tick-item" data-until="2027-02-08"><a href="https://www.brooklynbp.nyc.gov/community-boards/" target="_blank" rel="noopener">By Feb 8: Apply to join your community board, ages 16 and up</a></span>
+              <span class="tick-item" data-until="2027-02-28"><a href="https://www.nyc.gov/site/dsny/businesses/cwz/rollout-schedule.page" target="_blank" rel="noopener">By Feb 28: East New York businesses must choose a trash hauler, or the city assigns one at the top rate</a></span>
+              <span class="tick-item" aria-hidden="true"><a href="/east-new-york-affordable-housing-fast-track/" tabindex="-1">New: East New York led the city in new affordable housing. Who can afford it?</a></span>
+              <span class="tick-item" aria-hidden="true"><a href="/medicaid-work-rules-start-jan-1-check-where-you-stand/" tabindex="-1">Medicaid work rules are now in effect. Here’s what to know</a></span>
+              <span class="tick-item" data-until="2027-01-31" aria-hidden="true"><a href="https://portal.311.nyc.gov/article/?kanumber=KA-03650" target="_blank" rel="noopener" tabindex="-1">From Jan 4: Emergency heating help for eligible households. Call 718-557-1399</a></span>
+              <span class="tick-item" data-until="2027-01-05" aria-hidden="true"><a href="https://www.nyc.gov/assets/brooklyncb15/downloads/pdf/2026/United-States-Post-Office-Hiring-Events.pdf" target="_blank" rel="noopener" tabindex="-1">Jan 5: Postal Service hiring event, 1050 Forbell St, 10am–2pm</a></span>
+              <span class="tick-item" data-until="2027-01-16" aria-hidden="true"><a href="https://www.nycgovparks.org/events/2027/01/16/mlk-jr-day-of-service-at-highland-park" target="_blank" rel="noopener" tabindex="-1">Jan 16: MLK Day of Service at Highland Park, Jamaica Ave &amp; Shepherd Ave, 10am–noon, free</a></span>
+              <span class="tick-item" data-until="2027-01-20" aria-hidden="true"><a href="https://www.bklynlibrary.org/calendar/vision-board-party-new-lots-library-20270120-0200pm" target="_blank" rel="noopener" tabindex="-1">Jan 20: Free Vision Board Party for adults, New Lots Library, 818 Schenck Ave, 2–4pm</a></span>
+              <span class="tick-item" data-until="2027-01-27" aria-hidden="true"><a href="https://www.nyc.gov/site/brooklyncb5/meetings/meetings.page" target="_blank" rel="noopener" tabindex="-1">Jan 27: Community Board 5 General Board Meeting, 127 Pennsylvania Ave, 3rd floor, 6:30pm</a></span>
+              <span class="tick-item" data-until="2027-02-08" aria-hidden="true"><a href="https://www.brooklynbp.nyc.gov/community-boards/" target="_blank" rel="noopener" tabindex="-1">By Feb 8: Apply to join your community board, ages 16 and up</a></span>
+              <span class="tick-item" data-until="2027-02-28" aria-hidden="true"><a href="https://www.nyc.gov/site/dsny/businesses/cwz/rollout-schedule.page" target="_blank" rel="noopener" tabindex="-1">By Feb 28: East New York businesses must choose a trash hauler, or the city assigns one at the top rate</a></span>
             </div>
           </div>
         </div>
@@ -3228,6 +3220,20 @@
     }
     showPageFromHash();
     window.addEventListener('hashchange', showPageFromHash);
+
+    // ── Ticker: drop items after their last day (New York time) ──
+    (() => {
+      const track = document.querySelector('.breaking-track');
+      if (!track) return;
+      const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      track.querySelectorAll('[data-until]').forEach(el => { if (el.dataset.until < today) el.remove(); });
+      // Keep each half wider than the bar so a short list still loops without a gap.
+      for (let i = 0; i < 4 && track.children.length && track.scrollWidth / 2 < track.parentElement.clientWidth; i++) {
+        [...track.children].forEach(el => { const copy = el.cloneNode(true); copy.setAttribute('aria-hidden', 'true'); copy.querySelector('a').tabIndex = -1; track.append(copy); });
+      }
+      const width = track.scrollWidth / 2;
+      if (width) track.style.animationDuration = Math.round(width / 60) + 's';
+    })();
 
     // ── Mobile nav ────────────────────────────────
     const menuBtn = document.getElementById('menu-toggle');
