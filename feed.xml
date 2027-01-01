@@ -6,12 +6,21 @@
     <atom:link href="https://eastnewyorktimes.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Independent community news for East New York, Cypress Hills, City Line, Starrett City and Brownsville, Brooklyn.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:43:55 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:22:00 -0500</lastBuildDate>
     <image>
       <url>https://eastnewyorktimes.com/enyt-mark-512.png</url>
       <title>East New York Times</title>
       <link>https://eastnewyorktimes.com/</link>
     </image>
+    <item>
+      <title>East New York Led the City in New Affordable Housing. Now 12 Other Districts Get a Fast Track.</title>
+      <link>https://eastnewyorktimes.com/east-new-york-affordable-housing-fast-track/</link>
+      <guid isPermaLink="true">https://eastnewyorktimes.com/east-new-york-affordable-housing-fast-track/</guid>
+      <pubDate>Fri, 01 Jan 2027 15:22:00 -0500</pubDate>
+      <dc:creator>Deric Johnson</dc:creator>
+      <category>Housing</category>
+      <description>The city counted 5,794 new affordable homes in East New York’s district in five years, more than any other. Its “very low income” limit for a family of three is $76,350.</description>
+    </item>
     <item>
       <title>Brooklyn gets the first new jail. It should not inherit Rikers.</title>
       <link>https://eastnewyorktimes.com/brooklyn-first-new-jail-should-not-inherit-rikers/</link>
@@ -265,14 +274,6 @@
       <pubDate>Tue, 14 Jul 2026 09:00:00 -0400</pubDate>
       <dc:creator>Deric Johnson</dc:creator>
       <description>Dominique Alexandre explains how Council Member Sandy Nurse’s office helps District 37 residents navigate housing, sanitation, and city bureaucracy.</description>
-    </item>
-    <item>
-      <title>“No Reason for These Takeovers”: New NYPD Youth Commander Pitches a Reset at East New York’s Community Hub</title>
-      <link>https://eastnewyorktimes.com/nypd-youth-commander-perez/</link>
-      <guid isPermaLink="true">https://eastnewyorktimes.com/nypd-youth-commander-perez/</guid>
-      <pubDate>Thu, 02 Jul 2026 09:00:00 -0400</pubDate>
-      <dc:creator>Deric Johnson</dc:creator>
-      <description>Captain Lori Perez, the NYPD officer now overseeing Youth Strategies at 127 Pennsylvania Avenue, told CB5 she wants to restore the building and bring youth programming back to East New York.</description>
     </item>
   </channel>
 </rss>
