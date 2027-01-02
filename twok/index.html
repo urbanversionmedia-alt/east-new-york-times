@@ -205,44 +205,31 @@
     gtag('config', 'G-ESCSB47KZY');
   </script>
 
+  <link rel="stylesheet" href="/site-menu.css" />
+  <script src="/site-menu.js" defer></script>
 </head>
 <body>
 
   <div class="topbar">Education Report — District 19 · 2-K Rollout · Community Board 5</div>
 
-  <header class="header">
-    <div class="container">
-      <div class="header-inner">
-        <a href="https://eastnewyorktimes.com" class="masthead">
-          <div class="masthead-name">East New York <span>Times</span></div>
-          <div class="masthead-sub">Community Journalism for East New York, Brooklyn</div>
-        </a>
-        <nav class="nav" aria-label="Main navigation">
-          <ul>
-            <li><a href="#">News</a></li>
-            <li><a href="#">Transit</a></li>
-            <li><a href="#">Housing</a></li>
-            <li><a href="#">Civic</a></li>
-            <li><a href="#">About</a></li>
-          </ul>
-        </nav>
-        <div class="header-cta">
-          <a href="#" class="btn btn-accent">Subscribe</a>
-        </div>
-        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')==='true'?'false':'true'); document.querySelector('.mobile-nav').classList.toggle('open')">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-menu">
+    <div class="site-menu-bar">
+      <a href="/" class="site-menu-logo" aria-label="East New York Times home">
+        <span class="site-menu-name">East New York <span>Times</span></span>
+        <span class="site-menu-tag">East New York &middot; Brooklyn &middot; Est. 2026</span>
+      </a>
+      <nav class="site-menu-links" id="site-menu-links" aria-label="Primary">
+        <ul>
+          <li><a href="/stories/">Stories</a></li>
+          <li><a href="/#opinion">Opinion</a></li>
+          <li><a href="/#events">Events</a></li>
+          <li><a href="/honorary-street-names/">Street Names</a></li>
+          <li><a href="/about/">About</a></li>
+        </ul>
+      </nav>
+      <a href="https://eastnewyorktimes1.substack.com" class="site-menu-subscribe" target="_blank" rel="noopener">Subscribe</a>
+      <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-menu-links" aria-label="Open menu"><span></span></button>
     </div>
-    <nav class="mobile-nav" aria-label="Mobile navigation">
-      <ul>
-        <li><a href="#">News</a></li>
-        <li><a href="#">Transit</a></li>
-        <li><a href="#">Housing</a></li>
-        <li><a href="#">Civic</a></li>
-        <li><a href="#">About</a></li>
-      </ul>
-    </nav>
   </header>
   <div style="background:var(--surface);border-bottom:1px solid var(--border);padding:0.6rem 0;"><div class="container"><a href="https://eastnewyorktimes.com" style="font-size:0.8rem;font-weight:600;color:var(--text-muted);letter-spacing:0.04em;text-decoration:none;">← Back to East New York Times</a></div></div>
 

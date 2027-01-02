@@ -422,21 +422,6 @@
     .newsletter-text h2 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; margin-bottom: 0.4rem; }
     .newsletter-text h2 span { color: var(--accent); }
     .newsletter-text p { font-size: 0.9rem; color: var(--text-muted); max-width: 44ch; }
-    .newsletter-form { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-    .newsletter-form input {
-      padding: 0.6rem 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      color: var(--text);
-      font-size: 0.875rem;
-      min-width: 260px;
-      font-family: var(--font-body);
-    }
-    .newsletter-form input::placeholder { color: var(--text-faint); }
-    .newsletter-form input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-dim); }
-    .form-success-msg { display: none; font-size: 0.875rem; font-weight: 600; color: var(--accent); padding: 0.6rem 1rem; background: var(--accent-dim); border-radius: var(--radius); }
-    .form-success-msg.show { display: block; }
 
     /* ── FOOTER ─────────────────────────────────── */
     .footer { background: var(--surface); border-top: 1px solid var(--border); padding-block: 2.5rem 1.5rem; }
@@ -563,9 +548,7 @@
     @media (max-width: 640px) {
       .news-grid { grid-template-columns: 1fr; }
       .newsletter-inner { flex-direction: column; align-items: flex-start; }
-      .newsletter-form { flex-direction: column; width: 100%; }
-      .newsletter-form input { min-width: 0; width: 100%; }
-      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+          .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
       .mission-stats { grid-template-columns: 1fr 1fr; }
     }
     p a:not([class]){text-decoration:underline;text-underline-offset:2px;}
@@ -653,6 +636,8 @@
 }
   </script>
   <link rel="alternate" type="application/rss+xml" title="East New York Times" href="https://eastnewyorktimes.com/feed.xml" />
+  <link rel="stylesheet" href="/site-menu.css" />
+  <script src="/site-menu.js" defer></script>
 </head>
 <body>
 
@@ -662,47 +647,24 @@
   <div class="topbar">East New York, Brooklyn · Independent Community Journalism</div>
 
   <!-- HEADER -->
-  <header class="header" id="header">
-    <div class="container header-inner">
-      <a href="#" class="masthead" onclick="showPage('home'); return false;">
-        <span class="masthead-name">East New York <span>Times</span></span>
-        <span class="masthead-sub">East New York · Brooklyn · Est. 2026</span>
+  <header class="site-menu">
+    <div class="site-menu-bar">
+      <a href="/" class="site-menu-logo" aria-label="East New York Times home">
+        <span class="site-menu-name">East New York <span>Times</span></span>
+        <span class="site-menu-tag">East New York &middot; Brooklyn &middot; Est. 2026</span>
       </a>
-      <nav class="nav" aria-label="Primary">
+      <nav class="site-menu-links" id="site-menu-links" aria-label="Primary">
         <ul>
-          <li><a href="#" onclick="showPage('home'); return false;" class="active" id="nav-home">Home</a></li>
-          <li><a href="#" onclick="showPage('articles'); return false;" id="nav-articles">Stories</a></li>
-          <li><a href="/stories/" id="nav-archive">Archive</a></li>
-          <li><a href="/honorary-street-names/" id="nav-honorary">Honorary Names</a></li>
-          <li><a href="#" onclick="showPage('opinion'); return false;" id="nav-opinion">Opinion</a></li>
-          <li><a href="#" onclick="showPage('events'); return false;" id="nav-events">Events</a></li>
-          <li><a href="/the-sit-down/" id="nav-sit-down">The Sit Down</a></li>
-          <li><a href="/ethics/" id="nav-ethics">Ethics</a></li>
-          <li><a href="#" onclick="showPage('about'); return false;" id="nav-about">About</a></li>
+          <li><a href="/stories/">Stories</a></li>
+          <li><a href="/#opinion">Opinion</a></li>
+          <li><a href="/#events">Events</a></li>
+          <li><a href="/honorary-street-names/">Street Names</a></li>
+          <li><a href="/about/">About</a></li>
         </ul>
       </nav>
-      <div class="header-cta">
-        <a href="https://eastnewyorktimes1.substack.com" target="_blank" rel="noopener" class="btn btn-ghost">Subscribe</a>
-        <a href="https://eastnewyorktimes1.substack.com" target="_blank" rel="noopener" class="btn btn-accent">Read on Substack</a>
-      </div>
-      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-label="Open menu">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="https://eastnewyorktimes1.substack.com" class="site-menu-subscribe" target="_blank" rel="noopener">Subscribe</a>
+      <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-menu-links" aria-label="Open menu"><span></span></button>
     </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
-      <ul>
-        <li><a href="#" onclick="showPage('home'); closeMobileNav(); return false;">Home</a></li>
-        <li><a href="#" onclick="showPage('articles'); closeMobileNav(); return false;">Stories</a></li>
-        <li><a href="/stories/">Archive</a></li>
-        <li><a href="/honorary-street-names/">Honorary Names</a></li>
-        <li><a href="#" onclick="showPage('opinion'); closeMobileNav(); return false;">Opinion</a></li>
-        <li><a href="#" onclick="showPage('events'); closeMobileNav(); return false;">Events</a></li>
-        <li><a href="/the-sit-down/">The Sit Down</a></li>
-        <li><a href="/ethics/">Ethics</a></li>
-        <li><a href="/corrections/">Corrections</a></li>
-        <li><a href="#" onclick="showPage('about'); closeMobileNav(); return false;">About</a></li>
-      </ul>
-    </nav>
   </header>
 
   <!-- ══════════════════════════════════════════════
@@ -802,7 +764,7 @@
         <div class="section-head">
           <h2>Latest Stories</h2>
           <div class="section-head-line"></div>
-          <a href="#" onclick="showPage('articles'); return false;">All Stories →</a>
+          <a href="/stories/">All Stories →</a>
         </div>
         <div class="news-grid">
           <div class="news-card">
@@ -1133,7 +1095,7 @@
         <div class="section-head">
           <h2>Opinion</h2>
           <div class="section-head-line"></div>
-          <a href="#" onclick="showPage('opinion'); return false;">All Opinion →</a>
+          <a href="#opinion">All Opinion →</a>
         </div>
         <article class="letter-feature">
           <a class="opinion-photo" href="/brooklyn-first-new-jail-should-not-inherit-rikers/" tabindex="-1" aria-hidden="true"><img loading="lazy" decoding="async" src="/brooklyn-jail-atlantic-avenue.jpg" alt="" width="2048" height="1554" /></a>
@@ -1212,7 +1174,7 @@
             <div class="section-head">
               <h2>Community Events</h2>
               <div class="section-head-line"></div>
-              <a href="#" onclick="showPage('events'); return false;">All Events →</a>
+              <a href="#events">All Events →</a>
             </div>
             <div class="events-list">
               <div class="event-item">
@@ -1276,7 +1238,7 @@
           <div class="mission-text">
             <h2>Independent Journalism for <span>East New York</span></h2>
             <p>The East New York Times is a community-first publication dedicated to covering the people, decisions, and events that shape life in East New York, Brooklyn. We answer to our community — not corporations, not advertisers, not political parties.</p>
-            <a href="#" onclick="showPage('about'); return false;" class="btn btn-accent">Our Mission →</a>
+            <a href="/about/" class="btn btn-accent">Our Mission →</a>
           </div>
           <div class="mission-stats">
             <div class="mission-stat">
@@ -1308,11 +1270,7 @@
             <h2>Stay Informed About <span>East New York</span></h2>
             <p>Get the latest stories, civic updates, and community news delivered to your inbox — free, always.</p>
           </div>
-          <form class="newsletter-form" id="nl-form" novalidate>
-            <input type="email" placeholder="your@email.com" required aria-label="Email address" autocomplete="email" />
-            <button type="submit" class="btn btn-accent">Subscribe Free</button>
-            <div class="form-success-msg" id="nl-success">You're in — welcome to the community!</div>
-          </form>
+          <a href="https://eastnewyorktimes1.substack.com" target="_blank" rel="noopener" class="btn btn-accent">Subscribe Free on Substack</a>
         </div>
       </div>
     </section>
@@ -3180,15 +3138,15 @@
         <div class="footer-col">
           <h4>Navigate</h4>
           <ul>
-            <li><a href="#" onclick="showPage('home'); return false;">Home</a></li>
-            <li><a href="#" onclick="showPage('articles'); return false;">Stories</a></li>
+            <li><a href="/">Home</a></li>
+            <li><a href="/stories/">Stories</a></li>
             <li><a href="/stories/">Full Story Archive</a></li>
             <li><a href="/honorary-street-names/">Honorary Names</a></li>
             <li><a href="/how-to-request-street-conaming-cb5/">Request a Co-Naming</a></li>
-            <li><a href="#" onclick="showPage('opinion'); return false;">Opinion</a></li>
-            <li><a href="#" onclick="showPage('events'); return false;">Events</a></li>
+            <li><a href="#opinion">Opinion</a></li>
+            <li><a href="#events">Events</a></li>
             <li><a href="/the-sit-down/">The Sit Down</a></li>
-            <li><a href="#" onclick="showPage('about'); return false;">About</a></li>
+            <li><a href="/about/">About</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -3239,7 +3197,7 @@
     const hashPages = { home: 'home', stories: 'articles', articles: 'articles', opinion: 'opinion', letters: 'opinion', events: 'events', about: 'about' };
     function showPageFromHash() {
       const key = (window.location.hash || '').replace('#', '').toLowerCase();
-      if (hashPages[key]) showPage(hashPages[key]);
+      if (!key || hashPages[key]) showPage(hashPages[key] || 'home');
     }
     showPageFromHash();
     window.addEventListener('hashchange', showPageFromHash);
@@ -3257,32 +3215,6 @@
       const width = track.scrollWidth / 2;
       if (width) track.style.animationDuration = Math.round(width / 60) + 's';
     })();
-
-    // ── Mobile nav ────────────────────────────────
-    const menuBtn = document.getElementById('menu-toggle');
-    const mobileNav = document.getElementById('mobile-nav');
-    menuBtn.addEventListener('click', () => {
-      const open = menuBtn.getAttribute('aria-expanded') === 'true';
-      menuBtn.setAttribute('aria-expanded', String(!open));
-      mobileNav.classList.toggle('open', !open);
-    });
-    function closeMobileNav() {
-      menuBtn.setAttribute('aria-expanded', 'false');
-      mobileNav.classList.remove('open');
-    }
-
-    // ── Newsletter form ───────────────────────────
-    const nlForm = document.getElementById('nl-form');
-    if (nlForm) {
-      nlForm.addEventListener('submit', e => {
-        e.preventDefault();
-        const input = nlForm.querySelector('input');
-        if (!input.validity.valid) { input.focus(); return; }
-        nlForm.querySelector('input').style.display = 'none';
-        nlForm.querySelector('button').style.display = 'none';
-        document.getElementById('nl-success').classList.add('show');
-      });
-    }
   </script>
 
 </body>

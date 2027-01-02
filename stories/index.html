@@ -605,27 +605,30 @@
     p a:not([class]){text-decoration:underline;text-underline-offset:2px;}
   </style>
   <link rel="alternate" type="application/rss+xml" title="East New York Times" href="https://eastnewyorktimes.com/feed.xml" />
+  <link rel="stylesheet" href="/site-menu.css" />
+  <script src="/site-menu.js" defer></script>
 </head>
 <body>
 
   <div class="topbar">East New York, Brooklyn · Independent Community Journalism</div>
 
-  <header class="header">
-    <div class="container header-inner">
-      <a href="/" class="masthead">
-        <span class="masthead-name">East New York <span>Times</span></span>
-        <span class="masthead-sub">East New York · Brooklyn · Est. 2026</span>
+  <header class="site-menu">
+    <div class="site-menu-bar">
+      <a href="/" class="site-menu-logo" aria-label="East New York Times home">
+        <span class="site-menu-name">East New York <span>Times</span></span>
+        <span class="site-menu-tag">East New York &middot; Brooklyn &middot; Est. 2026</span>
       </a>
-      <nav class="nav" aria-label="Primary">
+      <nav class="site-menu-links" id="site-menu-links" aria-label="Primary">
         <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/stories/" class="active" aria-current="page">Archive</a></li>
-          <li><a href="/honorary-street-names/">Honorary Names</a></li>
-          <li><a href="/the-sit-down/">The Sit Down</a></li>
-          <li><a href="/ethics/">Ethics</a></li>
-          <li><a href="https://eastnewyorktimes1.substack.com" target="_blank" rel="noopener">Subscribe</a></li>
+          <li><a href="/stories/">Stories</a></li>
+          <li><a href="/#opinion">Opinion</a></li>
+          <li><a href="/#events">Events</a></li>
+          <li><a href="/honorary-street-names/">Street Names</a></li>
+          <li><a href="/about/">About</a></li>
         </ul>
       </nav>
+      <a href="https://eastnewyorktimes1.substack.com" class="site-menu-subscribe" target="_blank" rel="noopener">Subscribe</a>
+      <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-menu-links" aria-label="Open menu"><span></span></button>
     </div>
   </header>
 
@@ -637,6 +640,7 @@
         <p>The complete East New York Times (ENYT) archive — 65 reports, guides
         and explainers covering housing and NYCHA, Community Board 5, transit and development,
         schools, public safety, benefits and neighborhood life in East New York, Brooklyn.</p>
+        <p>Prefer to watch? <a href="/the-sit-down/" style="color:var(--accent);font-weight:600">See The Sit Down, our interview series</a>.</p>
       </div>
     </div>
 

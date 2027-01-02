@@ -1,0 +1,37 @@
+/* Shared site menu. Used on every page; class names are prefixed so page styles do not collide. */
+.site-menu { position: sticky; top: 0; z-index: 200; background: rgba(13,17,23,0.96); border-bottom: 1px solid #2d333b; font-family: 'Satoshi','Inter',sans-serif; font-size: 16px; line-height: 1.4; }
+.site-menu *, .site-menu *::before, .site-menu *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.site-menu a { color: inherit; text-decoration: none; border: 0; }
+.site-menu-bar { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 28px; }
+.site-menu .site-menu-logo { color: #e6edf3; display: block; flex-shrink: 0; margin-right: auto; }
+.site-menu-name { display: block; font-family: 'Clash Display',Georgia,serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap; }
+.site-menu-name span { color: #e8952a; }
+.site-menu-tag { display: block; margin-top: 4px; font-size: 10px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #8b949e; white-space: nowrap; }
+.site-menu ul { list-style: none; display: flex; align-items: center; gap: 26px; }
+.site-menu li { list-style: none; }
+.site-menu li::before, .site-menu li::marker { content: none; }
+.site-menu-links a { display: block; padding: 6px 0; font-size: 15px; font-weight: 500; color: #b1bac4; white-space: nowrap; border-bottom: 2px solid transparent; transition: color 160ms ease; }
+.site-menu-links a:hover { color: #e6edf3; }
+.site-menu-links a[aria-current] { color: #fff; border-bottom: 2px solid #e8952a; }
+.site-menu .site-menu-subscribe { display: inline-block; padding: 10px 18px; border-radius: 6px; background: #e8952a; color: #0d1117; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.site-menu .site-menu-subscribe:hover { background: #f0a848; }
+.site-menu a:focus-visible, .site-menu button:focus-visible { outline: 2px solid #e8952a; outline-offset: 3px; }
+.site-menu-toggle { display: none; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; align-items: center; justify-content: center; }
+.site-menu-toggle span, .site-menu-toggle span::before, .site-menu-toggle span::after { display: block; width: 24px; height: 2px; background: #e6edf3; position: relative; }
+.site-menu-toggle span::before, .site-menu-toggle span::after { content: ''; position: absolute; left: 0; }
+.site-menu-toggle span::before { top: -7px; }
+.site-menu-toggle span::after { top: 7px; }
+@media (max-width: 900px) {
+  .site-menu-bar { padding: 10px 20px; gap: 12px; flex-wrap: wrap; }
+  .site-menu-toggle { display: flex; }
+  .site-menu .site-menu-subscribe { padding: 9px 14px; font-size: 13px; }
+  .site-menu-links { display: none; order: 5; flex-basis: 100%; }
+  .site-menu-links.is-open { display: block; }
+  .site-menu-links ul { display: block; border-top: 1px solid #2d333b; padding: 6px 0; }
+  .site-menu-links a, .site-menu-links a[aria-current] { padding: 13px 0; font-size: 17px; border-bottom: 1px solid #21262d; }
+  .site-menu-links a[aria-current] { color: #e8952a; }
+  .site-menu-links li:last-child a { border-bottom: 0; }
+}
+@media (max-width: 480px) { .site-menu-name { font-size: 18px; } .site-menu-tag { font-size: 8px; letter-spacing: 0.08em; } .site-menu-bar { padding: 8px 16px; gap: 6px; } .site-menu .site-menu-subscribe { padding: 8px 11px; font-size: 12px; } }
+@media print { .site-menu { position: static; } .site-menu-links, .site-menu-subscribe, .site-menu-toggle { display: none !important; } }
+@media (max-width: 359px) { .site-menu-name { font-size: 16px; } .site-menu-tag { display: none; } .site-menu-bar { gap: 2px; padding: 8px 12px; } }

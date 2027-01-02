@@ -368,30 +368,29 @@
     gtag('config', 'G-ESCSB47KZY');
   </script>
 
+  <link rel="stylesheet" href="/site-menu.css" />
+  <script src="/site-menu.js" defer></script>
 </head>
 <body>
   <div class="topbar">East New York, Brooklyn — Independent Community Journalism</div>
 
-  <header class="header" id="header">
-    <div class="container header-inner">
-      <a href="../index.html" class="masthead">
-        <span class="masthead-name">East New York <span>Times</span></span>
-        <span class="masthead-sub">East New York · Brooklyn · Est. 2026</span>
+  <header class="site-menu">
+    <div class="site-menu-bar">
+      <a href="/" class="site-menu-logo" aria-label="East New York Times home">
+        <span class="site-menu-name">East New York <span>Times</span></span>
+        <span class="site-menu-tag">East New York &middot; Brooklyn &middot; Est. 2026</span>
       </a>
-
-      <nav class="nav" aria-label="Primary">
+      <nav class="site-menu-links" id="site-menu-links" aria-label="Primary">
         <ul>
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../index.html#stories" class="active">Stories</a></li>
-          <li><a href="../index.html#events">Events</a></li>
-          <li><a href="../index.html#about">About</a></li>
+          <li><a href="/stories/">Stories</a></li>
+          <li><a href="/#opinion">Opinion</a></li>
+          <li><a href="/#events">Events</a></li>
+          <li><a href="/honorary-street-names/">Street Names</a></li>
+          <li><a href="/about/">About</a></li>
         </ul>
       </nav>
-
-      <div class="header-cta">
-        <a href="https://urbanversionmedia.substack.com" target="_blank" rel="noopener" class="btn btn-ghost">Subscribe</a>
-        <a href="https://urbanversionmedia.substack.com" target="_blank" rel="noopener" class="btn btn-accent">Read on Substack</a>
-      </div>
+      <a href="https://eastnewyorktimes1.substack.com" class="site-menu-subscribe" target="_blank" rel="noopener">Subscribe</a>
+      <button type="button" class="site-menu-toggle" aria-expanded="false" aria-controls="site-menu-links" aria-label="Open menu"><span></span></button>
     </div>
   </header>
 
