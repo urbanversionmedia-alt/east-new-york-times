@@ -422,21 +422,6 @@
     .newsletter-text h2 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; margin-bottom: 0.4rem; }
     .newsletter-text h2 span { color: var(--accent); }
     .newsletter-text p { font-size: 0.9rem; color: var(--text-muted); max-width: 44ch; }
-    .newsletter-form { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-    .newsletter-form input {
-      padding: 0.6rem 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      color: var(--text);
-      font-size: 0.875rem;
-      min-width: 260px;
-      font-family: var(--font-body);
-    }
-    .newsletter-form input::placeholder { color: var(--text-faint); }
-    .newsletter-form input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-dim); }
-    .form-success-msg { display: none; font-size: 0.875rem; font-weight: 600; color: var(--accent); padding: 0.6rem 1rem; background: var(--accent-dim); border-radius: var(--radius); }
-    .form-success-msg.show { display: block; }
 
     /* ── FOOTER ─────────────────────────────────── */
     .footer { background: var(--surface); border-top: 1px solid var(--border); padding-block: 2.5rem 1.5rem; }
@@ -563,9 +548,7 @@
     @media (max-width: 640px) {
       .news-grid { grid-template-columns: 1fr; }
       .newsletter-inner { flex-direction: column; align-items: flex-start; }
-      .newsletter-form { flex-direction: column; width: 100%; }
-      .newsletter-form input { min-width: 0; width: 100%; }
-      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+          .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
       .mission-stats { grid-template-columns: 1fr 1fr; }
     }
     p a:not([class]){text-decoration:underline;text-underline-offset:2px;}
@@ -1287,11 +1270,7 @@
             <h2>Stay Informed About <span>East New York</span></h2>
             <p>Get the latest stories, civic updates, and community news delivered to your inbox — free, always.</p>
           </div>
-          <form class="newsletter-form" id="nl-form" novalidate>
-            <input type="email" placeholder="your@email.com" required aria-label="Email address" autocomplete="email" />
-            <button type="submit" class="btn btn-accent">Subscribe Free</button>
-            <div class="form-success-msg" id="nl-success">You're in — welcome to the community!</div>
-          </form>
+          <a href="https://eastnewyorktimes1.substack.com" target="_blank" rel="noopener" class="btn btn-accent">Subscribe Free on Substack</a>
         </div>
       </div>
     </section>
@@ -3236,19 +3215,6 @@
       const width = track.scrollWidth / 2;
       if (width) track.style.animationDuration = Math.round(width / 60) + 's';
     })();
-
-    // ── Newsletter form ───────────────────────────
-    const nlForm = document.getElementById('nl-form');
-    if (nlForm) {
-      nlForm.addEventListener('submit', e => {
-        e.preventDefault();
-        const input = nlForm.querySelector('input');
-        if (!input.validity.valid) { input.focus(); return; }
-        nlForm.querySelector('input').style.display = 'none';
-        nlForm.querySelector('button').style.display = 'none';
-        document.getElementById('nl-success').classList.add('show');
-      });
-    }
   </script>
 
 </body>
